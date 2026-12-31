@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://kr-fiscal-check.dynv6.net/</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://kr-fiscal-check.dynv6.net/</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
 <url><loc>https://kr-fiscal-check.dynv6.net/budget.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://kr-fiscal-check.dynv6.net/debt.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
 <url><loc>https://kr-fiscal-check.dynv6.net/calculator.html</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
@@ -19,6 +19,8 @@
 <url><loc>https://kr-fiscal-check.dynv6.net/health-insurance-calculator.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://kr-fiscal-check.dynv6.net/pension-tax-credit-calculator.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 <url><loc>https://kr-fiscal-check.dynv6.net/rent-tax-credit-calculator.html</loc><lastmod>2026-12-29</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://kr-fiscal-check.dynv6.net/card-deduction-calculator.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+<url><loc>https://kr-fiscal-check.dynv6.net/national-pension-calculator.html</loc><lastmod>2027-01-01</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
 
   <url><loc>https://kr-fiscal-check.dynv6.net/contact.html</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.4</priority></url>
   <url><loc>https://kr-fiscal-check.dynv6.net/guides/2026-budget-debt-interest.html</loc><lastmod>2026-12-29</lastmod><changefreq>yearly</changefreq><priority>0.7</priority></url>
